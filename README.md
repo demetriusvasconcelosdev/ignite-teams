@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Nomeie o grupo, escolha o time e inclua a jogadora. A contagem é atualizada e o nome fica disponível para remoção.
+Crie o grupo Futebol de sábado, adicione Ana ao time A e troque de time. Ao incluir Bia no time B, a lista mostra apenas as jogadoras do time selecionado.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Grupo e seleção de time | Ana no time A do futebol de sábado |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Grupo e seleção de time"> | <img src="docs/fluxo/2.png" width="310" alt="Ana no time A do futebol de sábado"> |
+| Criação do grupo | Ana no time A | Bia no time B |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Criação do grupo"> | <img src="docs/fluxo/2.png" width="310" alt="Ana no time A"> | <img src="docs/fluxo/3.png" width="310" alt="Bia no time B"> |
 <!-- /fluxo -->
